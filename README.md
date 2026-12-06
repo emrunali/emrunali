@@ -125,6 +125,10 @@ I'm a visiting researcher in **Dr. Peng He's lab** at the **University of Califo
   <img src="https://github-stats-extended.vercel.app/api?username=emrunali&custom_title=Mrunali%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=react&hide_rank=true" alt="Mrunali's GitHub Stats"/>
 </p>
 
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=emrunali&layout=compact&theme=react&hide=html,css&langs_count=6" alt="Most Used Languages"/>
+</p>
+
 ---
 
 <p align="center">
