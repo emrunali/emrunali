@@ -61,10 +61,10 @@ I'm a visiting researcher in **Dr. Peng He's lab** at the **University of Califo
 
 | Project | Contribution |
 | :--- | :--- |
-| [**nf-core/cellpainting**](https://github.com/nf-core/cellpainting/pull/43) | Improved CellProfiler test assertions to address nondeterministic outputs across platforms. |
-| [**nf-core/scrnaseq**](https://github.com/nf-core/scrnaseq/issues/531#issuecomment-4136263314) | Identified and documented a three-file FASTQ edge case affecting Cell Ranger input handling. |
 | [**Exercise Mimetics Discovery**](https://github.com/BioITHackathons/Exercise-Mimetics-Discovery-via-Gene-Set-Foundation-Models-and-CFDE-Data-Integration) | Used gene-set foundation model embeddings to connect exercise-induced transcriptional responses with chemical perturbations. 🏆 First place, Bio-IT World FAIR Data Hackathon (2026). |
 | [**FedPathHarmony**](https://github.com/collaborativebioinformatics/FedPathHarmony) | Collaborative federated learning pipeline for pathology image harmonization and cancer detection. CMU–NVIDIA Hackathon (2026). |
+| [**nf-core/cellpainting**](https://github.com/nf-core/cellpainting/pull/43) | Improved CellProfiler test assertions to address nondeterministic outputs across platforms. |
+| [**nf-core/scrnaseq**](https://github.com/nf-core/scrnaseq/issues/531#issuecomment-4136263314) | Identified and documented a three-file FASTQ edge case affecting Cell Ranger input handling. |
 
 ---
 
@@ -119,10 +119,10 @@ I'm a visiting researcher in **Dr. Peng He's lab** at the **University of Califo
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emrunali&show_icons=true&hide_rank=true&theme=transparent" alt="GitHub statistics" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=emrunali&custom_title=Mrunali%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=react&hide_rank=true" alt="Mrunali's GitHub Stats"/>
 </p>
 
 ---
