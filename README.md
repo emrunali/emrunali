@@ -23,7 +23,7 @@
 
 ### 🧬 About Me
 
-I'm a visiting researcher in **Dr. Peng He's lab at the University of California, San Francisco (UCSF)**, working with single-cell and spatial transcriptomic data to understand cellular behavior in health and disease.
+I'm a visiting researcher in **Dr. Peng He's lab** at the **University of California, San Francisco (UCSF)**, working with single-cell and spatial transcriptomic data to understand cellular behavior in health and disease.
 
 - 🎓 MS in Bioinformatics, San Jose State University.
 - 🎓 MSc in Biotechnology, Vellore Institute of Technology.
@@ -115,7 +115,6 @@ I'm a visiting researcher in **Dr. Peng He's lab at the University of California
 
 ![Nextflow](https://img.shields.io/badge/Nextflow-24B064?style=flat-square)
 ![HPC](https://img.shields.io/badge/HPC-455A64?style=flat-square)
-![SLURM](https://img.shields.io/badge/SLURM-455A64?style=flat-square)
 ![Reproducible Research](https://img.shields.io/badge/Reproducible_Research-168C96?style=flat-square)
 
 ---
