@@ -27,6 +27,7 @@ I'm a visiting researcher in **Dr. Peng He's lab** at the **University of Califo
 
 - 🎓 MS in Bioinformatics, San Jose State University.
 - 🎓 MSc in Biotechnology, Vellore Institute of Technology.
+- 🎓 BSc in Biotechnology, Veer Narmad South Gujarat University.
 - 🔬 Currently contributing to a reference atlas of lung fibrosis, with a focus on epithelial cell populations.
 - 🧠 Interested in integrative omics, gene regulation, cellular interactions and computational modeling of biological systems.
 - 💻 Passionate about reproducible bioinformatics workflows and open-source research.
