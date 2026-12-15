@@ -30,7 +30,7 @@ I'm a visiting researcher in **Dr. Peng He's lab** at the **University of Califo
 - 🔬 Currently contributing to a reference atlas of lung fibrosis, with a focus on epithelial cell populations.
 - 🧠 Interested in integrative omics, gene regulation, cellular interactions and computational modeling of biological systems.
 - 💻 Passionate about reproducible bioinformatics workflows and open-source research.
-- 🌱 Outside research, I enjoy Indian classical dance and mountaineering.
+- 🌱 Outside research, I dance, and the season decides the rest: hiking and pickleball when it's warm, board games and puzzles when winter keeps me in.
 
 ---
 
